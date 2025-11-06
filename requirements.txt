@@ -1,0 +1,13 @@
+# FastAPI for building the API
+fastapi==0.115.4
+
+# Uvicorn for ASGI server (for development and production)
+uvicorn[gunicorn] == 0.22.0
+
+# Connection pooling via `databases` package (this handles async SQL pooling)
+databases==0.7.1
+
+# SQLite for in-memory DB (no need for external DB server)
+sqlite==3.36.0  # SQLite is usually included in Python, but you can ensure the version
+
+aiosqlite

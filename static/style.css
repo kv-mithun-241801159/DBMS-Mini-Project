@@ -1,0 +1,125 @@
+body {
+font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+background-color: #f4f6f8;
+color: #111;
+margin: 0;
+padding: 0;
+}
+
+.container {
+max-width: 900px;
+margin: 0 auto;
+padding: 20px;
+}
+
+h1 {
+text-align: center;
+color: #222;
+}
+
+.card {
+background: #fff;
+border-radius: 10px;
+padding: 20px;
+margin: 20px 0;
+box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+h2 {
+margin-top: 0;
+color: #333;
+}
+
+form input,
+form textarea,
+form button {
+display: block;
+width: 100%;
+box-sizing: border-box;
+margin: 10px 0;
+padding: 10px;
+border-radius: 8px;
+border: 1px solid #ccc;
+font-size: 15px;
+}
+
+form input:focus,
+form textarea:focus {
+outline: none;
+border-color: #007bff;
+box-shadow: 0 0 3px rgba(0, 123, 255, 0.5);
+}
+
+button {
+background-color: #007bff;
+color: white;
+font-weight: 600;
+border: none;
+cursor: pointer;
+transition: background 0.3s ease;
+}
+
+button:hover {
+background-color: #0056b3;
+}
+
+.row {
+display: flex;
+justify-content: space-between;
+flex-wrap: wrap;
+gap: 10px;
+}
+
+.row button {
+flex: 1;
+padding: 12px;
+font-size: 16px;
+}
+
+/* Active toggle highlighting */
+.toggle.active {
+  background-color: #0ea5e9;
+  box-shadow: 0 0 0 2px rgba(14,165,233,0.2) inset;
+}
+
+.table {
+width: 100%;
+border-collapse: collapse;
+margin-top: 15px;
+}
+
+.table th,
+.table td {
+border: 1px solid #e2e2e2;
+text-align: left;
+padding: 10px;
+font-size: 14px;
+}
+
+.table th {
+background-color: #f1f1f1;
+font-weight: bold;
+}
+
+.table tr:nth-child(even) {
+background-color: #fafafa;
+}
+
+.alert {
+padding: 10px;
+background-color: #007bff;
+color: white;
+margin: 10px 0;
+border-radius: 5px;
+}
+
+.alert.error {
+background-color: #dc3545;
+}
+
+#lists p {
+text-align: center;
+color: #555;
+font-style: italic;
+margin-top: 10px;
+}

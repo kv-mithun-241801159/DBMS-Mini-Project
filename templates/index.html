@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>College Lost & Found</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Campus  Lost & Found</h1>
+
+    <section class="card">
+      <h2>Report Lost Item</h2>
+      <form id="lost-form">
+        <input name="item_name" placeholder="Item name" required />
+        <input name="date_lost" type="date" required />
+        <input name="contact_info" placeholder="Your contact (email/phone)" required />
+        <textarea name="description" placeholder="Describe where/how you lost it" required></textarea>
+        <button type="submit">Submit Lost</button>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>Report Found Item</h2>
+      <form id="found-form">
+        <input name="item_name" placeholder="Item name" required />
+        <input name="date_found" type="date" required />
+        <input name="contact_info" placeholder="Your contact (email/phone)" required />
+        <textarea name="description" placeholder="Describe where/how you found it" required></textarea>
+        <button type="submit">Submit Found</button>
+      </form>
+    </section>
+
+    <section class="card">
+      <div class="row">
+        <button id="btn-show-lost" class="toggle">Show Lost Items</button>
+        <button id="btn-show-found" class="toggle">Show Found Items</button>
+      </div>
+      <div id="lists"></div>
+    </section>
+
+  </div>
+  <script src="/static/script.js"></script>
+</body>
+</html>
